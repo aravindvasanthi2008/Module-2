@@ -12,19 +12,13 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-def result(a, b):
-  mod = a % b
-  print("Modulo is:", mod)
-   
-a = int(input("Enter first number: "))
-
-b = int(input("Enter second number: "))
+<img width="400" height="208" alt="image" src="https://github.com/user-attachments/assets/0e173db5-fbc1-4cb9-95f7-33550cf998da" />
 
 
-result(a, b)
+
 
 ## Output
-<img width="448" height="221" alt="image" src="https://github.com/user-attachments/assets/8b6ab56a-fdee-4c34-9317-f2efcfc0b7d4" />
+<img width="672" height="326" alt="image" src="https://github.com/user-attachments/assets/79e33906-876d-4936-a662-2a8031108e8e" />
 
 
 ## Result
