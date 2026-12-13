@@ -13,7 +13,9 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 def result(a, b):
+
    mod = a % b
+   
    print("Modulo is:", mod)
    
 a = int(input("Enter first number: "))
